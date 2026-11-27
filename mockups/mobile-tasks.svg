@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="816" viewBox="0 0 390 816" font-family="Inter,Arial,sans-serif">
+<rect x="1" y="1" width="388" height="814" rx="12" fill="#14171d" stroke="#424650"/>
+<text x="20" y="37" fill="#e2e8f0" font-size="23" text-anchor="start" font-weight="600">Задачи</text>
+<rect x="326" y="13" width="44" height="40" rx="6" fill="#6688dc" stroke="none"/>
+<text x="348" y="41" fill="#e2e8f0" font-size="25" text-anchor="middle" font-weight="400">+</text>
+<rect x="16" y="65" width="358" height="37" rx="6" fill="#242b35" stroke="none"/>
+<rect x="20" y="69" width="175" height="29" rx="6" fill="#414b5b" stroke="none"/>
+<text x="107" y="89" fill="#e2e8f0" font-size="14" text-anchor="middle" font-weight="400">Мои</text>
+<text x="285" y="89" fill="#a5adba" font-size="14" text-anchor="middle" font-weight="400">Все</text>
+<rect x="16" y="118" width="358" height="45" rx="6" fill="#20252d" stroke="none"/>
+<text x="28" y="146" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">⌄ Дом и семья</text>
+<rect x="34" y="171" width="340" height="45" rx="6" fill="#20252d" stroke="none"/>
+<text x="46" y="199" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">⌄ Детский сад</text>
+<rect x="52" y="224" width="322" height="45" rx="6" fill="#28364d" stroke="none"/>
+<text x="64" y="252" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Позвонить в Kita</text>
+<rect x="52" y="277" width="322" height="45" rx="6" fill="#20252d" stroke="none"/>
+<text x="64" y="305" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Подготовить документы</text>
+<rect x="34" y="330" width="340" height="45" rx="6" fill="#20252d" stroke="none"/>
+<text x="46" y="358" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">› Покупки</text>
+<rect x="16" y="383" width="358" height="45" rx="6" fill="#20252d" stroke="none"/>
+<text x="28" y="411" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">› Велосипед</text>
+<rect x="16" y="436" width="358" height="45" rx="6" fill="#20252d" stroke="none"/>
+<text x="28" y="464" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">› Личные проекты</text>
+<rect x="10" y="730" width="370" height="76" rx="6" fill="#222832" stroke="none"/>
+<text x="101" y="758" fill="#8caaff" font-size="23" text-anchor="middle" font-weight="400">☷</text>
+<text x="289" y="758" fill="#98a1af" font-size="23" text-anchor="middle" font-weight="400">▦</text>
+<text x="101" y="783" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">Задачи</text>
+<text x="289" y="783" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">Календарь</text>
+</svg>

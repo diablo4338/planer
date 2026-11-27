@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Inter,Arial,sans-serif">
+<rect x="1" y="1" width="998" height="638" rx="12" fill="#14171d" stroke="#424650"/>
+<rect x="1" y="1" width="998" height="62" rx="10" fill="#20242c" stroke="none"/>
+<text x="24" y="39" fill="#e2e8f0" font-size="23" text-anchor="start" font-weight="600">Tasks</text>
+<rect x="330" y="15" width="192" height="34" rx="6" fill="#101319" stroke="none"/>
+<rect x="334" y="19" width="92" height="26" rx="6" fill="#414b5b" stroke="none"/>
+<text x="380" y="37" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">Мои</text>
+<text x="474" y="37" fill="#a5adba" font-size="13" text-anchor="middle" font-weight="400">Все</text>
+<rect x="800" y="15" width="150" height="34" rx="6" fill="#6688dc" stroke="none"/>
+<text x="875" y="37" fill="#e2e8f0" font-size="14" text-anchor="middle" font-weight="400">+ Задача</text>
+<text x="976" y="37" fill="#e2e8f0" font-size="14" text-anchor="middle" font-weight="400">S</text>
+<path d="M650 63 L650 639" stroke="#363c46" fill="none"/>
+<text x="24" y="94" fill="#98a1af" font-size="12" text-anchor="start" font-weight="600">ПРОЕКТЫ И ЗАДАЧИ</text>
+<rect x="24" y="112" width="602" height="44" rx="6" fill="#20252d" stroke="none"/>
+<text x="38" y="139" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="600">⌄  Дом и семья</text>
+<rect x="49" y="167" width="577" height="44" rx="6" fill="#1a1e26" stroke="none"/>
+<text x="63" y="194" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">⌄  Детский сад</text>
+<circle cx="510" cy="189" r="3" fill="#d8b15c"/>
+<text x="521" y="194" fill="#d8b15c" font-size="12" text-anchor="start" font-weight="400">В работе</text>
+<rect x="74" y="222" width="552" height="44" rx="6" fill="#28364d" stroke="none"/>
+<text x="88" y="249" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Позвонить в Kita</text>
+<circle cx="510" cy="244" r="3" fill="#94a3b8"/>
+<text x="521" y="249" fill="#94a3b8" font-size="12" text-anchor="start" font-weight="400">Открыта</text>
+<rect x="74" y="277" width="552" height="44" rx="6" fill="#1a1e26" stroke="none"/>
+<text x="88" y="304" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Подготовить документы</text>
+<circle cx="510" cy="299" r="3" fill="#55bc91"/>
+<text x="521" y="304" fill="#55bc91" font-size="12" text-anchor="start" font-weight="400">Готова</text>
+<rect x="49" y="332" width="577" height="44" rx="6" fill="#1a1e26" stroke="none"/>
+<text x="63" y="359" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">›  Покупки</text>
+<circle cx="510" cy="354" r="3" fill="#94a3b8"/>
+<text x="521" y="359" fill="#94a3b8" font-size="12" text-anchor="start" font-weight="400">Открыта</text>
+<rect x="24" y="387" width="602" height="44" rx="6" fill="#20252d" stroke="none"/>
+<text x="38" y="414" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="600">›  Велосипед</text>
+<rect x="24" y="442" width="602" height="44" rx="6" fill="#20252d" stroke="none"/>
+<text x="38" y="469" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="600">›  Личные проекты</text>
+<path d="M37 156 L37 376" stroke="#495464" fill="none"/>
+<path d="M62 211 L62 321" stroke="#495464" fill="none"/>
+<text x="670" y="100" fill="#e2e8f0" font-size="17" text-anchor="start" font-weight="600">Ноябрь 2026</text>
+<text x="976" y="100" fill="#a5adba" font-size="20" text-anchor="end" font-weight="400">‹   ›</text>
+<text x="692.1428571428571" y="133" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Пн</text>
+<text x="736.4285714285714" y="133" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Вт</text>
+<text x="780.7142857142857" y="133" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Ср</text>
+<text x="825.0" y="133" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Чт</text>
+<text x="869.2857142857142" y="133" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Пт</text>
+<text x="913.5714285714286" y="133" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Сб</text>
+<text x="957.8571428571429" y="133" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Вс</text>
+<text x="957.8571428571429" y="165" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">1</text>
+<text x="692.1428571428571" y="199" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">2</text>
+<text x="736.4285714285714" y="199" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">3</text>
+<text x="780.7142857142857" y="199" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">4</text>
+<text x="825.0" y="199" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">5</text>
+<circle cx="825.0" cy="207" r="3" fill="#6688dc"/>
+<text x="869.2857142857142" y="199" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">6</text>
+<text x="913.5714285714286" y="199" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">7</text>
+<text x="957.8571428571429" y="199" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">8</text>
+<text x="692.1428571428571" y="233" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">9</text>
+<text x="736.4285714285714" y="233" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">10</text>
+<text x="780.7142857142857" y="233" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">11</text>
+<text x="825.0" y="233" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">12</text>
+<circle cx="825.0" cy="241" r="3" fill="#6688dc"/>
+<text x="869.2857142857142" y="233" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">13</text>
+<text x="913.5714285714286" y="233" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">14</text>
+<text x="957.8571428571429" y="233" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">15</text>
+<text x="692.1428571428571" y="267" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">16</text>
+<text x="736.4285714285714" y="267" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">17</text>
+<text x="780.7142857142857" y="267" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">18</text>
+<text x="825.0" y="267" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">19</text>
+<text x="869.2857142857142" y="267" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">20</text>
+<text x="913.5714285714286" y="267" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">21</text>
+<circle cx="913.5714285714286" cy="275" r="3" fill="#6688dc"/>
+<text x="957.8571428571429" y="267" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">22</text>
+<text x="692.1428571428571" y="301" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">23</text>
+<text x="736.4285714285714" y="301" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">24</text>
+<text x="780.7142857142857" y="301" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">25</text>
+<rect x="805.8571428571429" y="282" width="38.285714285714285" height="32" rx="6" fill="#6688dc" stroke="none"/>
+<text x="825.0" y="301" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">26</text>
+<circle cx="825.0" cy="309" r="3" fill="#fff"/>
+<text x="869.2857142857142" y="301" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">27</text>
+<text x="913.5714285714286" y="301" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">28</text>
+<text x="957.8571428571429" y="301" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">29</text>
+<circle cx="957.8571428571429" cy="309" r="3" fill="#6688dc"/>
+<text x="692.1428571428571" y="335" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">30</text>
+<path d="M670 363 L980 363" stroke="#363c46" fill="none"/>
+<text x="670" y="391" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="600">26 ноября</text>
+<rect x="670" y="405" width="310" height="56" rx="6" fill="#252c38" stroke="none"/>
+<rect x="670" y="405" width="3" height="56" rx="1" fill="#6688dc" stroke="none"/>
+<text x="682" y="424" fill="#9baac0" font-size="12" text-anchor="start" font-weight="400">14:30 · Детский сад</text>
+<text x="682" y="444" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">Позвонить в Kita</text>
+<rect x="670" y="470" width="310" height="56" rx="6" fill="#20252d" stroke="none"/>
+<rect x="670" y="470" width="3" height="56" rx="1" fill="#6688dc" stroke="none"/>
+<text x="682" y="489" fill="#9baac0" font-size="12" text-anchor="start" font-weight="400">18:00 · Велосипед</text>
+<text x="682" y="509" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">Забрать запчасти</text>
+</svg>

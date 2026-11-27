@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="810" viewBox="0 0 540 810" font-family="Inter,Arial,sans-serif">
+<rect x="1" y="1" width="538" height="808" rx="12" fill="#14171d" stroke="#424650"/>
+<text x="24" y="36" fill="#e2e8f0" font-size="20" text-anchor="start" font-weight="600">Редактирование задачи</text>
+<text x="514" y="35" fill="#e2e8f0" font-size="24" text-anchor="end" font-weight="400">×</text>
+<text x="24" y="65" fill="#d8b15c" font-size="13" text-anchor="start" font-weight="400">● Есть несохранённые изменения</text>
+<text x="24" y="94" fill="#a5adba" font-size="13" text-anchor="start" font-weight="400">Название *</text>
+<rect x="24" y="104" width="492" height="40" rx="6" fill="#20252d" stroke="#424650"/>
+<text x="37" y="129" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Позвонить в Kita</text>
+<text x="24" y="169" fill="#a5adba" font-size="13" text-anchor="start" font-weight="400">Родительская задача</text>
+<rect x="24" y="179" width="492" height="150" rx="6" fill="#20252d" stroke="#424650"/>
+<text x="39" y="206" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">Без родителя</text>
+<text x="39" y="240" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">⌄ Дом и семья</text>
+<rect x="30" y="253" width="480" height="32" rx="6" fill="#28364d" stroke="none"/>
+<text x="490" y="274" fill="#55bc91" font-size="15" text-anchor="start" font-weight="400">✓</text>
+<text x="63" y="274" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">Детский сад</text>
+<text x="63" y="308" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">Покупки</text>
+<text x="24" y="357" fill="#a5adba" font-size="13" text-anchor="start" font-weight="400">Описание задачи</text>
+<rect x="24" y="367" width="492" height="72" rx="6" fill="#20252d" stroke="#424650"/>
+<text x="37" y="392" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Уточнить наличие свободных мест.</text>
+<text x="24" y="462" fill="#a5adba" font-size="13" text-anchor="start" font-weight="400">Ответственный</text>
+<rect x="24" y="472" width="492" height="40" rx="6" fill="#20252d" stroke="#424650"/>
+<text x="37" y="497" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Я   ⌄</text>
+<path d="M24 528 L516 528" stroke="#363c46" fill="none"/>
+<text x="24" y="554" fill="#e2e8f0" font-size="16" text-anchor="start" font-weight="600">Событие</text>
+<text x="24" y="581" fill="#a5adba" font-size="13" text-anchor="start" font-weight="400">Дата</text>
+<text x="280" y="581" fill="#a5adba" font-size="13" text-anchor="start" font-weight="400">Время (необязательно)</text>
+<rect x="24" y="591" width="236" height="40" rx="6" fill="#20252d" stroke="#424650"/>
+<rect x="280" y="591" width="236" height="40" rx="6" fill="#20252d" stroke="#424650"/>
+<text x="36" y="616" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">26.11.2026</text>
+<text x="292" y="616" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">14:30</text>
+<text x="24" y="659" fill="#a5adba" font-size="13" text-anchor="start" font-weight="400">Описание события</text>
+<rect x="24" y="669" width="492" height="52" rx="6" fill="#20252d" stroke="#424650"/>
+<text x="37" y="694" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="400">Звонок в детский сад</text>
+<rect x="24" y="748" width="120" height="40" rx="6" fill="#20252d" stroke="#424650"/>
+<text x="84" y="773" fill="#e2e8f0" font-size="14" text-anchor="middle" font-weight="400">Отмена</text>
+<rect x="365" y="748" width="151" height="40" rx="6" fill="#6688dc" stroke="none"/>
+<text x="440" y="773" fill="#e2e8f0" font-size="14" text-anchor="middle" font-weight="400">Сохранить</text>
+</svg>

@@ -1,0 +1,359 @@
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.workspace-create {
+  min-height: 40px;
+  min-width: 100px;
+}
+
+.outside-scope {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+
+.editor-panel .details-header {
+  align-items: flex-start;
+}
+
+.editor-form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.editor-body {
+  flex: 1;
+  padding-block: 16px;
+}
+
+.editor-fields {
+  display: grid;
+  min-width: 0;
+  gap: 14px;
+}
+
+.editor-field {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+  gap: 6px;
+}
+
+.editor-field label {
+  color: var(--secondary-text);
+  font-size: 13px;
+}
+
+.editor-field input,
+.editor-field textarea,
+.editor-search,
+.editor-date-picker input {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+.editor-field textarea {
+  resize: vertical;
+  max-height: 65dvh;
+}
+
+.editor-field input:focus-visible,
+.editor-field textarea:focus-visible,
+.editor-search:focus-within,
+.editor-date-picker input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.editor-field [aria-invalid="true"] {
+  border-color: var(--error);
+}
+
+.editor-field [readonly],
+.editor-field :disabled {
+  color: var(--secondary-text);
+  opacity: 0.85;
+}
+
+.editor-field-error,
+.editor-alert {
+  color: var(--error);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.editor-alert,
+.editor-review {
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.editor-review {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  overflow-wrap: anywhere;
+}
+
+.editor-review h3,
+.editor-event h3 {
+  font-weight: 650;
+}
+
+.editor-dirty {
+  color: var(--status-progress);
+  font-size: 13px;
+}
+
+.editor-picker-trigger {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  height: auto;
+  justify-content: space-between;
+  text-align: left;
+  white-space: normal;
+  font-weight: 400;
+  background: var(--surface);
+}
+
+.editor-picker-trigger span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.editor-date-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.editor-date-actions .editor-picker-trigger {
+  flex: 1;
+  width: auto;
+}
+
+.editor-date-actions button:last-child:not(:first-child) {
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+
+.editor-assignee-menu {
+  min-width: min(var(--radix-dropdown-menu-trigger-width), 88vw);
+}
+
+.editor-parent-picker {
+  display: grid;
+  gap: 5px;
+  padding: 7px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.editor-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 0;
+  background: var(--background);
+}
+
+.editor-field .editor-search input {
+  background: transparent;
+  border: 0;
+  padding-left: 0;
+  outline: 0;
+}
+
+.editor-parent-list {
+  max-height: 246px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: grid;
+  gap: 3px;
+  padding: 3px;
+}
+
+.editor-parent-list li {
+  display: flex;
+  min-width: 0;
+  --picker-indent: 0px;
+  padding-left: var(--picker-indent);
+}
+
+.editor-parent-list .depth-1 {
+  --picker-indent: 12px;
+}
+.editor-parent-list .depth-2 {
+  --picker-indent: 24px;
+}
+.editor-parent-list .depth-3 {
+  --picker-indent: 36px;
+}
+.editor-parent-list .depth-4 {
+  --picker-indent: 48px;
+}
+
+.editor-parent-picker .editor-parent-root,
+.editor-branch,
+.editor-parent-choice {
+  min-height: 44px;
+  border-radius: var(--radius);
+}
+
+.editor-parent-choice,
+.editor-parent-picker .editor-parent-root {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-width: 0;
+  gap: 8px;
+  padding-inline: 8px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.editor-parent-choice[aria-pressed="true"],
+.editor-parent-root[aria-pressed="true"] {
+  background: var(--selected);
+}
+
+.editor-branch {
+  display: grid;
+  flex: 0 0 44px;
+  place-items: center;
+  color: var(--secondary-text);
+}
+
+.editor-branch:hover,
+.editor-parent-choice:hover {
+  background: var(--hover);
+}
+
+.editor-event {
+  display: grid;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.editor-event-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.editor-date-picker {
+  min-width: 0;
+  grid-column: 1 / -1;
+  color: var(--foreground);
+}
+
+.editor-event-grid:has(.editor-date-picker) > .editor-field {
+  grid-column: 1 / -1;
+}
+
+.editor-date-picker .rdp-root {
+  --rdp-accent-color: var(--primary);
+  --rdp-accent-background-color: var(--selected);
+  --rdp-day-width: min(44px, 10vw);
+  --rdp-day-height: 40px;
+  --rdp-day_button-width: var(--rdp-day-width);
+  --rdp-day_button-height: var(--rdp-day-height);
+  margin-top: 8px;
+  padding: 8px;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  flex: none;
+  gap: 8px;
+  padding: 12px var(--gutter) max(14px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border);
+  background: var(--background);
+}
+
+.detail-edit-actions {
+  padding: 12px 0;
+}
+
+.editor-footer button,
+.editor-confirm-actions button {
+  min-height: 44px;
+}
+
+.editor-confirm {
+  gap: 10px;
+}
+
+.editor-confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 1023px) {
+  .workspace-create {
+    width: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .workspace-create span {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .editor-event-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.editor-form .editor-footer button {
+  min-width: 110px;
+}
+
+.editor-confirm[data-slot="dialog-content"] {
+  animation: none;
+}
+
+@media (max-width: 420px) {
+  .editor-confirm-actions button {
+    width: 100%;
+  }
+}
+
+.editor-header-actions {
+  display: flex;
+  flex: none;
+  gap: 2px;
+}

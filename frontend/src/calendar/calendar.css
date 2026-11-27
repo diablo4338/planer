@@ -1,0 +1,239 @@
+.calendar-panel {
+  min-width: 0;
+}
+
+.calendar-heading,
+.calendar-list-heading,
+.calendar-controls {
+  display: flex;
+  align-items: center;
+}
+
+.calendar-heading,
+.calendar-list-heading {
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.calendar-heading h2 {
+  font-size: 16px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.calendar-controls [data-slot="button"] {
+  width: 32px;
+  min-height: 36px;
+  color: var(--secondary-text);
+}
+
+.calendar-controls [data-slot="button"].calendar-today {
+  width: auto;
+  padding-inline: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.workspace-calendar-grid.rdp-root {
+  --rdp-accent-color: var(--primary);
+  --rdp-accent-background-color: var(--selected);
+  --rdp-day-width: auto;
+  --rdp-day-height: 34px;
+  --rdp-day_button-width: 100%;
+  --rdp-day_button-height: 34px;
+  --rdp-day_button-border-radius: var(--radius);
+  --rdp-outside-opacity: 1;
+  margin-top: 3px;
+}
+
+.workspace-calendar-grid .rdp-month,
+.workspace-calendar-grid .rdp-months,
+.workspace-calendar-grid .rdp-month_grid {
+  width: 100%;
+}
+
+.workspace-calendar-grid .rdp-month_grid {
+  table-layout: fixed;
+}
+
+.workspace-calendar-grid .rdp-month_caption {
+  display: none;
+}
+
+.workspace-calendar-grid .rdp-weekday {
+  color: var(--secondary-text);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.workspace-calendar-grid .rdp-day_button {
+  position: relative;
+  justify-content: center;
+  color: var(--foreground);
+  font-size: 13px;
+}
+
+.workspace-calendar-grid .rdp-outside .rdp-day_button {
+  color: var(--secondary-text);
+}
+
+.workspace-calendar-grid .rdp-day_button:hover {
+  background: var(--hover);
+}
+
+.workspace-calendar-grid .rdp-today:not(.rdp-selected) .rdp-day_button {
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.workspace-calendar-grid .rdp-today .rdp-day_button > span:first-child {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.workspace-calendar-grid .rdp-selected .rdp-day_button {
+  background: var(--selected);
+  border: 2px solid var(--primary);
+  font-weight: 650;
+}
+
+.workspace-calendar-grid .rdp-day_button:focus-visible {
+  outline-offset: 1px;
+}
+
+.workspace-calendar-grid
+  .rdp-day_button:has(.calendar-marker)
+  > span:first-child {
+  translate: 0 -4px;
+}
+
+.calendar-marker {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  bottom: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 11px;
+  line-height: 1;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.calendar-marker-dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--ownership-accent);
+}
+
+.calendar-marker-dot[data-ownership="other"] {
+  border-radius: 1px;
+  rotate: 45deg;
+}
+
+.calendar-day-list {
+  border-top: 1px solid var(--border);
+  margin-top: 14px;
+  padding-top: 11px;
+}
+
+.calendar-day-list h3 {
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.calendar-message {
+  padding-block: 9px;
+  color: var(--secondary-text);
+  font-size: 13px;
+}
+
+.calendar-events {
+  display: grid;
+  gap: 7px;
+  margin-top: 8px;
+  list-style: none;
+}
+
+.calendar-event {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  min-height: 44px;
+  padding: 7px 10px;
+  border-inline-start: 3px solid var(--ownership-accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--surface);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.calendar-event:hover {
+  background: var(--hover);
+}
+
+.calendar-event-meta,
+.calendar-event-description {
+  color: var(--secondary-text);
+  font-size: 12px;
+  white-space: pre-wrap;
+}
+
+.calendar-event-title {
+  font-size: 14px;
+}
+
+.calendar-event .ownership-name {
+  white-space: normal;
+}
+
+.calendar-event-meta {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.calendar-event-meta .task-status {
+  flex: none;
+  justify-self: start;
+  font-size: 12px;
+}
+
+.calendar-dialog[data-slot="dialog-content"] {
+  display: block;
+  max-height: min(85dvh, 720px);
+  overflow: auto;
+}
+
+.calendar-dialog .calendar-panel {
+  margin-top: 12px;
+}
+
+.task-row[data-revealed="true"] {
+  box-shadow: inset 0 0 0 2px var(--primary);
+}
+
+@media (max-width: 1023px) {
+  .calendar-section {
+    padding-block-start: 8px;
+  }
+
+  .calendar-controls [data-slot="button"] {
+    width: 44px;
+    min-height: 44px;
+  }
+
+  .workspace-calendar-grid.rdp-root {
+    --rdp-day-height: 44px;
+    --rdp-day_button-height: 44px;
+  }
+
+  .calendar-dialog[data-slot="dialog-content"] {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="816" viewBox="0 0 390 816" font-family="Inter,Arial,sans-serif">
+<rect x="1" y="1" width="388" height="814" rx="12" fill="#14171d" stroke="#424650"/>
+<text x="20" y="37" fill="#e2e8f0" font-size="23" text-anchor="start" font-weight="600">Календарь</text>
+<rect x="326" y="13" width="44" height="40" rx="6" fill="#6688dc" stroke="none"/>
+<text x="348" y="41" fill="#e2e8f0" font-size="25" text-anchor="middle" font-weight="400">+</text>
+<rect x="16" y="65" width="358" height="37" rx="6" fill="#242b35" stroke="none"/>
+<rect x="20" y="69" width="175" height="29" rx="6" fill="#414b5b" stroke="none"/>
+<text x="107" y="89" fill="#e2e8f0" font-size="14" text-anchor="middle" font-weight="400">Мои</text>
+<text x="285" y="89" fill="#a5adba" font-size="14" text-anchor="middle" font-weight="400">Все</text>
+<text x="20" y="141" fill="#e2e8f0" font-size="17" text-anchor="start" font-weight="600">Ноябрь 2026</text>
+<text x="366" y="141" fill="#a5adba" font-size="20" text-anchor="end" font-weight="400">‹   ›</text>
+<text x="45.0" y="174" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Пн</text>
+<text x="95.0" y="174" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Вт</text>
+<text x="145.0" y="174" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Ср</text>
+<text x="195.0" y="174" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Чт</text>
+<text x="245.0" y="174" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Пт</text>
+<text x="295.0" y="174" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Сб</text>
+<text x="345.0" y="174" fill="#8590a1" font-size="12" text-anchor="middle" font-weight="400">Вс</text>
+<text x="345.0" y="206" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">1</text>
+<text x="45.0" y="240" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">2</text>
+<text x="95.0" y="240" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">3</text>
+<text x="145.0" y="240" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">4</text>
+<text x="195.0" y="240" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">5</text>
+<circle cx="195.0" cy="248" r="3" fill="#6688dc"/>
+<text x="245.0" y="240" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">6</text>
+<text x="295.0" y="240" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">7</text>
+<text x="345.0" y="240" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">8</text>
+<text x="45.0" y="274" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">9</text>
+<text x="95.0" y="274" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">10</text>
+<text x="145.0" y="274" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">11</text>
+<text x="195.0" y="274" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">12</text>
+<circle cx="195.0" cy="282" r="3" fill="#6688dc"/>
+<text x="245.0" y="274" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">13</text>
+<text x="295.0" y="274" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">14</text>
+<text x="345.0" y="274" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">15</text>
+<text x="45.0" y="308" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">16</text>
+<text x="95.0" y="308" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">17</text>
+<text x="145.0" y="308" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">18</text>
+<text x="195.0" y="308" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">19</text>
+<text x="245.0" y="308" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">20</text>
+<text x="295.0" y="308" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">21</text>
+<circle cx="295.0" cy="316" r="3" fill="#6688dc"/>
+<text x="345.0" y="308" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">22</text>
+<text x="45.0" y="342" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">23</text>
+<text x="95.0" y="342" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">24</text>
+<text x="145.0" y="342" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">25</text>
+<rect x="173.0" y="323" width="44.0" height="32" rx="6" fill="#6688dc" stroke="none"/>
+<text x="195.0" y="342" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">26</text>
+<circle cx="195.0" cy="350" r="3" fill="#fff"/>
+<text x="245.0" y="342" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">27</text>
+<text x="295.0" y="342" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">28</text>
+<text x="345.0" y="342" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">29</text>
+<circle cx="345.0" cy="350" r="3" fill="#6688dc"/>
+<text x="45.0" y="376" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">30</text>
+<path d="M20 404 L370 404" stroke="#363c46" fill="none"/>
+<text x="20" y="432" fill="#e2e8f0" font-size="15" text-anchor="start" font-weight="600">26 ноября</text>
+<rect x="20" y="446" width="350" height="56" rx="6" fill="#252c38" stroke="none"/>
+<rect x="20" y="446" width="3" height="56" rx="1" fill="#6688dc" stroke="none"/>
+<text x="32" y="465" fill="#9baac0" font-size="12" text-anchor="start" font-weight="400">14:30 · Детский сад</text>
+<text x="32" y="485" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">Позвонить в Kita</text>
+<rect x="20" y="511" width="350" height="56" rx="6" fill="#20252d" stroke="none"/>
+<rect x="20" y="511" width="3" height="56" rx="1" fill="#6688dc" stroke="none"/>
+<text x="32" y="530" fill="#9baac0" font-size="12" text-anchor="start" font-weight="400">18:00 · Велосипед</text>
+<text x="32" y="550" fill="#e2e8f0" font-size="14" text-anchor="start" font-weight="400">Забрать запчасти</text>
+<rect x="10" y="730" width="370" height="76" rx="6" fill="#222832" stroke="none"/>
+<text x="101" y="758" fill="#98a1af" font-size="23" text-anchor="middle" font-weight="400">☷</text>
+<text x="289" y="758" fill="#8caaff" font-size="23" text-anchor="middle" font-weight="400">▦</text>
+<text x="101" y="783" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">Задачи</text>
+<text x="289" y="783" fill="#e2e8f0" font-size="13" text-anchor="middle" font-weight="400">Календарь</text>
+</svg>

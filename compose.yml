@@ -1,0 +1,102 @@
+x-logging: &logging
+  driver: local
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  db:
+    image: postgres:17.12-bookworm
+    command: ["postgres", "-c", "log_error_verbosity=terse", "-c", "log_min_error_statement=panic"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks: [database]
+    healthcheck:
+      test: ["CMD-SHELL", 'pg_isready -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    stop_grace_period: 60s
+    mem_limit: 512m
+    shm_size: 128m
+    pids_limit: 128
+    logging: *logging
+
+  backend:
+    build:
+      context: ./backend
+      target: runtime
+    environment:
+      APP_ENV: production
+      POSTGRES_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+      PUBLIC_ORIGIN: https://planer.smart-watering.org
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:?Set GOOGLE_CLIENT_ID}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:?Set GOOGLE_CLIENT_SECRET}
+      SESSION_LIFETIME_SECONDS: ${SESSION_LIFETIME_SECONDS:-604800}
+      OPERATOR_DB_TIMEOUT_SECONDS: ${OPERATOR_DB_TIMEOUT_SECONDS:-10}
+    networks: [database, web, egress]
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/health', timeout=7).close()"]
+      interval: 5s
+      timeout: 8s
+      start_period: 65s
+      retries: 5
+    restart: unless-stopped
+    stop_grace_period: 40s
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 256m
+    pids_limit: 128
+    logging: *logging
+
+  caddy:
+    build:
+      context: ./frontend
+      target: runtime
+      args:
+        VITE_WORKSPACE_TIMEZONE: ${VITE_WORKSPACE_TIMEZONE:-Europe/Berlin}
+    ports:
+      - target: 8080
+        published: "${PROXY_PORT:-8080}"
+        host_ip: "${PROXY_BIND_IP:?Set the Docker host VPN IPv4 address}"
+        protocol: tcp
+    networks: [web, egress]
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8081/api/health"]
+      interval: 10s
+      timeout: 8s
+      retries: 5
+    restart: unless-stopped
+    stop_grace_period: 35s
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 192m
+    pids_limit: 128
+    logging: *logging
+
+networks:
+  database:
+    internal: true
+  web:
+    internal: true
+  egress:
+volumes:
+  postgres-data:
