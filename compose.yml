@@ -17,9 +17,11 @@ services:
     networks: [database]
     healthcheck:
       test: ["CMD-SHELL", 'pg_isready -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
-      interval: 5s
+      interval: 15s
       timeout: 3s
-      retries: 20
+      start_period: 30s
+      start_interval: 5s
+      retries: 6
     restart: unless-stopped
     stop_grace_period: 60s
     mem_limit: 512m
@@ -47,11 +49,12 @@ services:
       db:
         condition: service_healthy
     healthcheck:
-      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/health', timeout=7).close()"]
-      interval: 5s
+      test: ["CMD", "python", "-S", "-c", "from http.client import HTTPConnection; probe = HTTPConnection('127.0.0.1', 8000, timeout=7); probe.request('GET', '/api/health'); raise SystemExit(probe.getresponse().status != 200)"]
+      interval: 10s
       timeout: 8s
       start_period: 65s
-      retries: 5
+      start_interval: 5s
+      retries: 3
     restart: unless-stopped
     stop_grace_period: 40s
     cap_drop: [ALL]
@@ -78,7 +81,7 @@ services:
       backend:
         condition: service_healthy
     healthcheck:
-      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8081/api/health"]
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "--header", "Host: planer.smart-watering.org", "http://127.0.0.1:8080/index.html"]
       interval: 10s
       timeout: 8s
       retries: 5

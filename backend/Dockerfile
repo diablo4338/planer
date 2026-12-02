@@ -35,4 +35,4 @@ COPY app app
 COPY alembic.ini .
 COPY migrations migrations
 USER app
-CMD ["sh", "-c", "python -m app.startup && exec uvicorn app.main:app --host 0.0.0.0 --no-proxy-headers --no-access-log --limit-concurrency 64 --timeout-graceful-shutdown 30"]
+CMD ["sh", "-c", "python -m app.startup && exec uvicorn app.main:app --host 0.0.0.0 --workers 1 --no-proxy-headers --no-access-log --limit-concurrency 64 --timeout-graceful-shutdown 30"]

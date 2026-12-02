@@ -88,7 +88,7 @@ Fixture variables and image bootstrap settings are managed by their tooling. The
 
 ### 2. Deploy the Git stack
 
-Use Docker Standalone, an endpoint that supports Compose builds from the Git checkout, and a stable stack name such as `family-plan`. Portainer Server connected to the application host's local Docker socket is the supported route. Some remote Agent endpoints reject Compose builds. [Portainer Git deployment](https://docs.portainer.io/user/docker/stacks/add), [Portainer remote build limitation](https://docs.portainer.io/faqs/known-issues/docker-compose-files-including-build-steps-fail)
+Use Docker Standalone, an endpoint that supports Compose builds from the Git checkout, and a stable stack name such as `family-plan`. Production health checks use `start_interval`, which requires Docker Engine 25.0 or later and Compose 2.20.2 or later. Portainer Server connected to the application host's local Docker socket is the supported route. Some remote Agent endpoints reject Compose builds. [Portainer Git deployment](https://docs.portainer.io/user/docker/stacks/add), [Portainer remote build limitation](https://docs.portainer.io/faqs/known-issues/docker-compose-files-including-build-steps-fail), [Docker healthcheck options](https://docs.docker.com/reference/dockerfile/#healthcheck), [Compose healthcheck](https://docs.docker.com/reference/compose-file/services/#healthcheck)
 
 1. Open **Stacks → Add stack → Git repository**. Enter the repository URL, reference such as `refs/heads/main`, and repository credentials if needed.
 2. Set **Compose path** to `compose.yml`. Leave **Additional paths** empty and relative path volumes disabled. When updating an existing stack, remove any previously configured additional path and keep the same stack name to retain the PostgreSQL volume.
@@ -188,7 +188,9 @@ For a Portainer-managed stack, perform updates in Portainer to keep its desired 
 | Inspect recent logs | `fp logs --tail 100 db backend caddy` | **Containers → service → Logs** | Prints recent stdout/stderr. No database writes. Keep logs private. |
 | Follow logs | `fp logs -f --tail 50 backend caddy` | Enable auto-refresh under **Logs** | Streams output. Ctrl+C stops following and leaves services running. |
 | Check public health | `curl -fsS https://planer.smart-watering.org/api/health` | Run from a host or client that reaches the public ingress | Expect `{"status":"ok"}`. The health check performs a database query without modifying data. |
-| Isolate application Caddy health | `fp exec caddy wget -qO- http://127.0.0.1:8081/api/health` | Run the same `wget` command in the **caddy** console | Expect `{"status":"ok"}`. Bypasses VPN, public DNS and central Caddy. No writes. |
+| Isolate the application Caddy API path | `fp exec caddy wget -qO- http://127.0.0.1:8081/api/health` | Run the same `wget` command in the **caddy** console | Expect `{"status":"ok"}`. Checks application Caddy, backend and database without going through the VPN, public DNS or central Caddy. |
+
+During normal operation, Docker checks PostgreSQL TCP readiness every 15 seconds, backend HTTP and database access every 10 seconds, and the SPA through application Caddy every 10 seconds. Only the backend Docker check runs SQL. If Caddy is healthy but API requests fail, use the internal API path check above to test its upstream route.
 
 ### Database and migrations
 
