@@ -1,6 +1,8 @@
 **
 !pyproject.toml
 !uv.lock
+!healthcheck/
+!healthcheck/main.go
 !app/
 !app/**
 !tests/

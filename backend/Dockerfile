@@ -22,6 +22,11 @@ CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--no-proxy-headers", "--no
 FROM base AS runtime-dependencies
 RUN uv sync --locked --no-dev
 
+FROM golang:1.27.4-alpine AS healthcheck-build
+WORKDIR /src
+COPY healthcheck/main.go .
+RUN CGO_ENABLED=0 GOTOOLCHAIN=local go build -trimpath -ldflags="-s -w" -o /backend-healthcheck main.go
+
 FROM python:3.13.18-slim-bookworm AS runtime
 ENV APP_ENV=production \
     PATH="/opt/venv/bin:$PATH" \
@@ -31,6 +36,7 @@ WORKDIR /app
 RUN groupadd --system app && useradd --system --gid app app \
     && python -m pip uninstall --yes pip
 COPY --from=runtime-dependencies /opt/venv /opt/venv
+COPY --from=healthcheck-build /backend-healthcheck /usr/local/bin/backend-healthcheck
 COPY app app
 COPY alembic.ini .
 COPY migrations migrations

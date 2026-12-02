@@ -190,7 +190,11 @@ For a Portainer-managed stack, perform updates in Portainer to keep its desired 
 | Check public health | `curl -fsS https://planer.smart-watering.org/api/health` | Run from a host or client that reaches the public ingress | Expect `{"status":"ok"}`. The health check performs a database query without modifying data. |
 | Isolate the application Caddy API path | `fp exec caddy wget -qO- http://127.0.0.1:8081/api/health` | Run the same `wget` command in the **caddy** console | Expect `{"status":"ok"}`. Checks application Caddy, backend and database without going through the VPN, public DNS or central Caddy. |
 
-During normal operation, Docker checks PostgreSQL TCP readiness every 15 seconds, backend HTTP and database access every 10 seconds, and the SPA through application Caddy every 10 seconds. Only the backend Docker check runs SQL. If Caddy is healthy but API requests fail, use the internal API path check above to test its upstream route.
+During normal operation, Docker checks PostgreSQL TCP readiness, backend HTTP and database access, and SPA delivery through application Caddy once per minute each. Two consecutive failures mark a service unhealthy, typically 1–2 minutes after the fault begins, or up to roughly 2 minutes 16 seconds if both checks time out. During startup, checks run every 5 seconds until the first success or the end of the startup period. The startup periods are 30 seconds for PostgreSQL and Caddy and 65 seconds for the backend.
+
+The backend probe is a standalone binary and requires HTTP 200 from `/api/health`. It is the only Docker check that runs SQL. If Caddy is healthy but API requests fail, use the internal API path check above to test its upstream route.
+
+After deploying through Portainer, verify that the target Engine received both intervals. For each of the three containers, run `docker inspect --format '{{.Config.Healthcheck.Interval}} {{.Config.Healthcheck.StartInterval}} {{.State.Health.Status}}' CONTAINER` on the Docker host. Once startup completes, expect `1m0s 5s healthy`.
 
 ### Database and migrations
 
