@@ -243,7 +243,10 @@ test("details resolve independently, use allowed actions, and show date-only dat
   expect(await within(panel).findByText(/26 ноября 2026/)).toBeTruthy();
   expect(within(panel).getByText("Уточнить расписание.")).toBeTruthy();
   expect(within(panel).getByRole("button", { name: "Готова" })).toBeTruthy();
-  expect(within(panel).queryByRole("button", { name: "В работе" })).toBeNull();
+  const unavailable = within(panel).getByRole("button", { name: "В работе" });
+  expect(unavailable.getAttribute("aria-disabled")).toBe("true");
+  fireEvent.click(unavailable);
+  expect(transitionTask).not.toHaveBeenCalled();
 });
 
 test("detail failure and retry do not reveal actions without server permissions", async () => {
@@ -264,7 +267,10 @@ test("detail failure and retry do not reveal actions without server permissions"
     "Задача больше недоступна",
   );
   fireEvent.click(within(panel).getByRole("button", { name: "Повторить" }));
-  expect(await within(panel).findByText("Без события")).toBeTruthy();
+  expect(
+    await within(panel).findByRole("heading", { name: "Сведения о задаче" }),
+  ).toBeTruthy();
+  expect(within(panel).queryByRole("heading", { name: "Событие" })).toBeNull();
   expect(within(panel).queryByText("Изменить статус")).toBeNull();
 });
 
@@ -282,7 +288,7 @@ test("a pending transition blocks repetition and synchronizes committed status",
   const button = await within(panel).findByRole("button", { name: "Готова" });
   fireEvent.click(button);
   await waitFor(() =>
-    expect((button as HTMLButtonElement).disabled).toBe(true),
+    expect(button.getAttribute("aria-disabled")).toBe("true"),
   );
   fireEvent.click(button);
   expect(transitionTask).toHaveBeenCalledOnce();
@@ -297,6 +303,9 @@ test("a pending transition blocks repetition and synchronizes committed status",
     }),
   );
   await act(() => pending.resolve(committed));
+  await waitFor(() => expect(button.getAttribute("aria-pressed")).toBe("true"));
+  fireEvent.click(button);
+  expect(transitionTask).toHaveBeenCalledOnce();
   expect(
     await within(panel).findByRole("button", { name: "Открыта" }),
   ).toBeTruthy();

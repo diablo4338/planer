@@ -76,7 +76,9 @@ async function task(page: Page, title: string): Promise<TaskDetails> {
 async function detail(page: Page, title: string) {
   await taskRow(page, title).click();
   const panel = page.getByRole("dialog", { name: title, exact: true });
-  await expect(panel.getByRole("button", { name: "Подзадача" })).toBeVisible();
+  await expect(
+    panel.getByRole("button", { name: "Добавить подзадачу" }),
+  ).toBeVisible();
   return panel;
 }
 async function savedDetail(page: Page, title: string) {
@@ -158,7 +160,7 @@ test("root, child and deep tasks persist with events, assignment and authoritati
     event_date: "2026-10-25",
     event_time: null,
   });
-  await page.getByRole("button", { name: "Подзадача" }).click();
+  await page.getByRole("button", { name: "Добавить подзадачу" }).click();
   await expect(
     dialog(page).getByText(/Родительская задача — Проект Stage 4/),
   ).toBeVisible();
@@ -182,7 +184,7 @@ test("root, child and deep tasks persist with events, assignment and authoritati
     event_time: "14:30:00",
     event_description: "Позвонить",
   });
-  await page.getByRole("button", { name: "Подзадача" }).click();
+  await page.getByRole("button", { name: "Добавить подзадачу" }).click();
   await formTitle(page).fill("Глубокая Stage 4");
   await save(page);
   await savedDetail(page, "Глубокая Stage 4");
@@ -577,7 +579,7 @@ test("the ALL picker includes a project hidden by MY, and a visible read-only pa
   await closeDetail(page);
   const root = await detail(page, "Проекты Алексея");
   await expect(root.getByRole("button", { name: "Изменить" })).toHaveCount(0);
-  await root.getByRole("button", { name: "Подзадача" }).click();
+  await root.getByRole("button", { name: "Добавить подзадачу" }).click();
   await expect(
     dialog(page).getByText("Родительская задача — Проекты Алексея"),
   ).toBeVisible();

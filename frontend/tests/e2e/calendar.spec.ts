@@ -323,7 +323,7 @@ test("event reveal expands the entire path on desktop and mobile and preserves o
   await selectTab(page, "Календарь");
   await eventButton(calendar(page), completed).click();
   await expect(
-    details(page, completed).getByRole("heading", { name: "Описание" }),
+    details(page, completed).getByRole("heading", { name: "Событие" }),
   ).toBeVisible();
   await shot(page, "mobile-event-reveal");
   await closeDetails(page);

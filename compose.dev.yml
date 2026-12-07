@@ -1,4 +1,4 @@
-name: family-plan
+name: family-plan-dev
 services:
   db:
     image: postgres:17.12-bookworm

@@ -123,7 +123,7 @@ test("responsive project tree, detail drawer, permissions and navigation", async
   await expect(
     page
       .getByRole("dialog")
-      .getByRole("button", { name: "Готова", exact: true }),
+      .getByRole("button", { name: "Изменить", exact: true }),
   ).toBeFocused();
   await page.keyboard.press("Escape");
   await expect(page.getByRole("dialog")).toHaveCount(0);
@@ -132,7 +132,9 @@ test("responsive project tree, detail drawer, permissions and navigation", async
   ).toBeFocused();
   await screenshot(page, "desktop-tree-dark");
   await page.getByRole("button", { name: /^Детский сад/ }).click();
-  await expect(page.getByRole("heading", { name: "Описание" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Сведения о задаче" }),
+  ).toBeVisible();
   await expect(
     page.getByRole("heading", { name: "Изменить статус" }),
   ).toHaveCount(0);

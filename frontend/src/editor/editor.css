@@ -301,10 +301,6 @@
   background: var(--background);
 }
 
-.detail-edit-actions {
-  padding: 12px 0;
-}
-
 .editor-footer button,
 .editor-confirm-actions button {
   min-height: 44px;

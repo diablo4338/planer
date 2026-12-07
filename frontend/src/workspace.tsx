@@ -286,12 +286,14 @@ export function Workspace({
     });
   }
 
-  function openTask(id: string) {
+  function openTask(id: string, rememberOpener = true) {
     if (!isCurrent(client, session)) return;
-    opener.current =
-      document.activeElement instanceof HTMLElement
-        ? document.activeElement
-        : null;
+    if (rememberOpener) {
+      opener.current =
+        document.activeElement instanceof HTMLElement
+          ? document.activeElement
+          : null;
+    }
     const entry = { familyPlanTask: id, familyPlanSession: generation };
     if (
       history.state?.familyPlanSession === generation &&
@@ -660,6 +662,11 @@ export function Workspace({
           session={session}
           previewTitle={taskNames.get(visibleSelection)}
           taskNames={taskNames}
+          subtasks={
+            tree.data?.filter((task) => task.parent_id === visibleSelection) ??
+            []
+          }
+          openSubtask={(id) => navigate(() => openTask(id, false))}
           people={names}
           peopleError={people.isError ? people.error : undefined}
           retryPeople={() => {
